@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install Digital Clock</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #121212;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #d0ffd0;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 0.5em;
+      color: #bfff00;
+      text-shadow: 0 0 10px #bfff00;
+    }
+
+    .size {
+      font-size: 1.2em;
+      color: #a0ffa0;
+      margin-bottom: 2em;
+    }
+
+    .install-btn {
+      background-color: #32cd32;
+      border: none;
+      color: black;
+      padding: 15px 40px;
+      font-size: 1.2em;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 0 20px rgba(50, 205, 50, 0.6);
+      animation: pulse 2s infinite;
+      transition: background-color 0.3s ease;
+      display: inline-block;
+    }
+
+    .install-btn:hover {
+      background-color: #3fea3f;
+    }
+
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 10px rgba(50, 205, 50, 0.5);
+      }
+      50% {
+        box-shadow: 0 0 25px rgba(50, 255, 50, 0.9);
+      }
+      100% {
+        box-shadow: 0 0 10px rgba(50, 205, 50, 0.5);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Install Digital Clock</h1>
+    <div class="size">Size: 24.9 MB</div>
+    <a href="https://example.com/your-file.dmg" class="install-btn" download>Install</a>
+  </div>
+</body>
+</html>
